@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IDFC — Bank (Responsive)</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'idfc-blue': '#2596be',
+            'idfc-light': '#00B2E2'
+          }
+        }
+      }
+    }
+  </script>
+
+  <meta name="description" content="IDFC offers — download our app and get exclusive discounts" />
+  <style>
+    html,body{height:100%;background-color:#fff;}
+    img{display:block}
+    @media (max-width:640px){
+      h1{font-size:1.4rem}
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="#" class="flex items-center gap-3">
+          <img src="img/logo.png" alt="IDFC logo" class="h-10 w-auto" onerror="this.style.display='none'" />
+          <span class="text-lg font-semibold text-idfc-blue">IDFC Bank</span>
+        </a>
+        <nav class="hidden sm:flex items-center gap-4 text-sm">
+          <a href="#offers" class="hover:underline">Offers</a>
+          <a href="#download" class="hover:underline">Download</a>
+          <a href="#contact" class="hover:underline">Contact</a>
+        </nav>
+        <button class="sm:hidden p-2 rounded-md" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+    <section class="mt-6">
+      <picture>
+        <source srcset="img/header-lg.webp" media="(min-width:1024px)">
+        <source srcset="img/header-md.webp" media="(min-width:640px)">
+        <img src="img/header.png" alt="IDFC banner" class="w-full h-auto rounded-lg shadow-md object-cover" />
+      </picture>
+    </section>
+
+    <section id="download" class="mt-8">
+      <div class="text-idfc-blue rounded-2xl p-6 sm:p-10 flex flex-col items-center gap-4">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-center">Download <span class="text-idfc-light">Our App</span></h1>
+        <div class="flex flex-col items-center gap-3 w-full">
+          <a href="download/idfc-app.apk" download class="inline-flex items-center justify-center w-full max-w-xs px-4 py-2 rounded-full border border-idfc-blue bg-transparent text-black font-semibold shadow hover:bg-idfc-blue hover:text-white transition" aria-label="Download APK">Protection Plan</a>
+          <a href="download/idfc-app.apk" download class="inline-flex items-center justify-center w-full max-w-xs px-4 py-2 rounded-full border border-idfc-blue bg-transparent text-black font-semibold shadow hover:bg-idfc-blue hover:text-white transition" aria-label="Google Play">Limit Increase</a>
+          <a href="download/idfc-app.apk" download class="inline-flex items-center justify-center w-full max-w-xs px-4 py-2 rounded-full border border-idfc-blue bg-transparent text-black font-semibold shadow hover:bg-idfc-blue hover:text-white transition" aria-label="How to Install">Card block</a>
+          <a href="download/idfc-app.apk" download class="inline-flex items-center justify-center w-full max-w-xs px-4 py-2 rounded-full border border-idfc-blue bg-transparent text-black font-semibold shadow hover:bg-idfc-blue hover:text-white transition" aria-label="Contact">Redeem Point</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-8 grid grid-cols-1 gap-6">
+      <img src="img/1.png" alt="Offer 1" class="w-full h-auto rounded-md shadow-sm" />
+      <img src="img/2.png" alt="Offer 2" class="w-full h-auto rounded-md shadow-sm" />
+      <img src="img/5.png" alt="Offer 3" class="w-full h-auto rounded-md shadow-sm" />
+    </section>
+
+    <section class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <img src="img/footer.png" alt="Footer image 1" class="w-full h-auto rounded-md" />
+      <img src="img/footer2.png" alt="Footer image 2" class="w-full h-auto rounded-md" />
+      <img src="img/footer3.png" alt="Footer image 3" class="w-full h-auto rounded-md sm:col-span-2" />
+    </section>
+
+    <footer id="contact" class="mt-8 text-center text-sm text-slate-600">
+      <p>© <span id="year"></span> IDFC — All rights reserved.</p>
+      <p class="mt-1">Contact: <a href="mailto:info@example.com" class="underline">info@example.com</a></p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
